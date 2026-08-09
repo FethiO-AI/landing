@@ -1,0 +1,21 @@
+.banner {
+  /* 1. Transformation en conteneur Flex */
+  display: flex;
+
+  /* 2. Empiler les éléments verticalement (Titre puis Texte puis Bouton) */
+  flex-direction: column;
+
+  /* 3. Centrer sur l'axe principal (Vertical quand flex-direction est column) */
+  justify-content: center;
+
+  /* 4. Centrer sur l'axe transversal (Horizontal quand flex-direction est column) */
+  align-items: center;
+
+  /* 5. Donner une hauteur suffisante pour l'effet "Hero" */
+  height: 500px; /* ou min-height: 80vh; */
+
+  /* 6. Image de fond & cosmétique */
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../../images/banner_pokemon.webp');  background-size: cover;
+  background-position: center;
+  color: white;
+}

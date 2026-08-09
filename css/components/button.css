@@ -1,0 +1,8 @@
+.btn-medium {
+  background-color: #167041;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: bold;
+}
